@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ohang — bepul musiqa</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">Ohang</div>
+      <button class="tab active" data-view="home">Asosiy</button>
+      <button class="tab" data-view="liked">Sevimlilar</button>
+    </nav>
+    <main>
+      <form id="searchForm">
+        <input
+          id="search"
+          type="search"
+          placeholder="Qo‘shiq yoki ijrochi qidiring"
+          autocomplete="off"
+        />
+        <button>Qidirish</button>
+      </form>
+      <section class="wave" id="wave">
+        <div>
+          <h1>Sizning oqimingiz</h1>
+          <p>Tasodifiy tartibda to‘xtovsiz musiqa</p>
+          <button id="waveBtn">Tinglash</button>
+        </div>
+        <div class="bars">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+      </section>
+      <div id="genres"></div>
+      <h2 id="heading">Trenddagi qo‘shiqlar</h2>
+      <p id="status"></p>
+      <div id="tracks"></div>
+    </main>
+    <footer>
+      <div class="now">
+        <img id="cover" alt="" />
+        <div><b id="title">Qo‘shiq tanlang</b><small id="artist"></small></div>
+      </div>
+      <div class="controls">
+        <div>
+          <button id="shuffle" title="Aralashtirish">🔀</button>
+          <button id="prev" title="Oldingi">⏮</button>
+          <button id="play" title="Ijro / pauza">▶</button>
+          <button id="next" title="Keyingi">⏭</button>
+          <button id="repeat" title="Takrorlash">🔁</button>
+        </div>
+        <div class="progress">
+          <span id="cur">0:00</span>
+          <input
+            id="seek"
+            type="range"
+            min="0"
+            max="100"
+            value="0"
+            aria-label="Vaqt"
+          />
+          <span id="dur">0:00</span>
+        </div>
+      </div>
+      <input
+        id="volume"
+        type="range"
+        min="0"
+        max="1"
+        step="0.01"
+        value="0.8"
+        aria-label="Ovoz"
+      />
+    </footer>
+    <div id="video"><div id="yt"></div></div>
+    <script src="main.js"></script>
+    <script src="theme.js"></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+  </body>
+</html>
